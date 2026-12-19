@@ -2,7 +2,7 @@
 
 A real estate platform where buyers can search, compare, and contact sellers for houses.
 
-**Live demo:** https://muse.ai/s/homeheaven-fi6typxyxutxi9/81cbVW36bYiiuDmMqaGjrhQ77T0Ci51xcp8U3dt-wZo
+**Live demo:** https://sachinsharma-ai.github.io/homeheaven/
 
 ## Features
 - 17 Jaipur-focused listings with search and type/BHK/price/furnishing filters
@@ -19,5 +19,5 @@ Open `index.html` in any modern browser. No build step or dependencies.
 
 ## Author
 Sachin Sharma — B.Tech CSE, Jaipur National University (Class of 2028)
-Portfolio: https://muse.ai/s/sachin-sharma-portfolio-xkt6txzxcxgrxkxkxm/J7giHB-o4d7OAMGW0TwOIF90z3LX19EKsQuQ8opmVes
+Portfolio: https://sachinsharma-ai.github.io/
 GitHub: https://github.com/sachinsharma-ai
